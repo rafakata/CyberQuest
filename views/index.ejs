@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CyberQuest</title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+ <body>
+    <!-- Header -->
+    <header>
+        <div class="logo-container">
+            <div class="logo">🎮</div>
+            <div class="brand-name">CyberQuest</div>
+        </div>
+        
+        <nav>
+            <a href="#hero">Inicio</a>
+            <a href="#features">Información</a>
+            <a href="#contact">Contacto</a>
+        </nav>
+
+        <button class="hamburger-btn" id="menuBtn" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <h2>Sumérgete en un mundo de aventuras épicas y conquista el ciberespacio</h2>
+        <div class="cta-buttons">
+            <button class="btn btn-primary" id="downloadBtn">DESCARGAR AHORA</button>
+            <a href="#features" class="btn btn-secondary">Más Información</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+        <h2>Características</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚔️</div>
+                <h3>Acción Intensa</h3>
+                <p>Combates épicos en tiempo real con mecánicas innovadoras que te mantendrán al límite</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🌍</div>
+                <h3>Mundo Abierto</h3>
+                <p>Explora vastos territorios llenos de secretos, misiones y desafíos sin límites</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <h3>Multijugador</h3>
+                <p>Únete a millones de jugadores en una experiencia social única y competitiva</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <p>Contacto: <a href="mailto:info@cyberquest.com">info@cyberquest.com</a></p>
+    </section>
+
+    <!-- Off-canvas Backdrop -->
+    <div class="off-canvas-backdrop" id="backdrop"></div>
+
+   <!-- Off-canvas Menu -->
+    <div class="off-canvas" id="offCanvas">
+        <button class="close-btn" id="closeBtn" aria-label="Cerrar menú">&times;</button>
+        <h3>Descargar CyberQuest</h3>
+        <div class="download-options">
+            <div class="download-option">
+                <div class="download-icon">🤖</div>
+                <span>Android</span>
+            </div>
+            <div class="download-option">
+                <div class="download-icon">🍎</div>
+                <span>iOS</span>
+            </div>
+            <div class="download-option">
+                <div class="download-icon">🪟</div>
+                <span>Windows</span>
+            </div>
+        </div>
+    </div>
+  </body>
+  <script src="/javascripts/javascript.js"></script>
+</html>
